@@ -1,16 +1,106 @@
-# React + Vite
+🌦️ Weather Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Weather Dashboard built using React (Vite) that allows users to search for real-time weather information by city.
 
-Currently, two official plugins are available:
+The app displays current weather conditions, temperature details, and visual charts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+🔍 Search weather by city name
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🌡️ Display current temperature, humidity, and weather conditions
 
-## Expanding the ESLint configuration
+📊 Temperature chart visualization
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎨 Modern UI with background styling
+
+⚡ Fast performance using Vite
+
+📦 Modular component-based structure
+
+🛠️ Tech Stack
+
+Frontend: React (Vite)
+
+Styling: CSS
+
+API: OpenWeather API (or whichever API you used)
+
+Charts: (e.g., Chart.js / Recharts if applicable)
+
+📁 Project Structure
+weather/
+│
+
+├── public/
+
+├── src/
+
+│   ├── assets/
+
+│   ├── App.jsx
+
+│   ├── App.css
+
+│   ├── main.jsx
+
+│   ├── index.css
+
+│   ├── SearchBar.jsx
+
+│   ├── WeatherCard.jsx
+
+│   ├── TemperatureChart.jsx
+
+│   ├── fetchWeather.jsx
+
+│   ├── weatherService.js
+
+│
+
+├── index.html
+
+├── package.json
+
+├── vite.config.js
+
+└── README.md
+
+📌 How It Works
+
+User enters a city name in the search bar.
+
+The app fetches weather data from the API.
+
+Weather details are displayed using the WeatherCard component.
+
+Temperature trends are visualized using the TemperatureChart component.
+
+API logic is handled inside fetchWeather.jsx or weatherService.js.
+
+📈 Future Improvements
+
+5-day / 7-day forecast
+
+Dark / Light mode toggle
+
+Geolocation-based weather
+
+Error handling improvements
+
+Loading spinners & animations
+
+🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+📄 License
+
+This project is open-source and available under the MIT License.
+
+Output:
+
+<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/5cdac9d8-e1c5-471f-a478-f1449402b4f1" />
+
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/4362be6b-ef16-4406-8239-032227df6511" />
+
